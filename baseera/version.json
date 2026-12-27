@@ -1,9 +1,9 @@
 {
  "app": "baseera",
- "versionCode": 114,
- "versionName": "1.0.3",
- "apk": "https://ahmouuuy.github.io/kingoftechnology/baseera/Baseera-1.0.3.apk",
- "size": 26172202,
- "sha256": "ed779d9601de4a48db12327b073ffcf0440f14aaf13e175750caa6c6b7bae262",
- "notes": "تأخير التفعيل: تقدر تخلي الدبل تاب يستنى نص ثانية أو ثانية أو ثانيتين قبل ما يفعّل، وأي سحب يلغي"
+ "versionCode": 115,
+ "versionName": "1.0.4",
+ "apk": "https://ahmouuuy.github.io/kingoftechnology/baseera/Baseera-1.0.4.apk",
+ "size": 26176298,
+ "sha256": "6298e0ec5acda489dcb789a8a0d1d238fba8f242a9d0a75a3d0bcb8b09ddf8b0",
+ "notes": "جديد: «اقرا الفقرة كلها» بلمسة بأربع صوابع، بيقرا الفقرة اللي أنت واقف عليها مش سطر واحد بس"
 }
