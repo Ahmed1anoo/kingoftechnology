@@ -1,9 +1,9 @@
 {
  "app": "baseera",
- "versionCode": 115,
- "versionName": "1.0.4",
- "apk": "https://ahmouuuy.github.io/kingoftechnology/baseera/Baseera-1.0.4.apk",
+ "versionCode": 116,
+ "versionName": "1.0.5",
+ "apk": "https://ahmouuuy.github.io/kingoftechnology/baseera/Baseera-1.0.5.apk",
  "size": 26176298,
- "sha256": "6298e0ec5acda489dcb789a8a0d1d238fba8f242a9d0a75a3d0bcb8b09ddf8b0",
- "notes": "جديد: «اقرا الفقرة كلها» بلمسة بأربع صوابع، بيقرا الفقرة اللي أنت واقف عليها مش سطر واحد بس"
+ "sha256": "6f3841217349c9483e2a6048f35a1f70a2853c27e02b29f51462b1c529d4d760",
+ "notes": "جديد: «اقرا العنصر بكل سطوره» — الرسالة في الواتس والتطبيقات بتتقرا كلها، العنوان والوقت والتفاصيل"
 }
