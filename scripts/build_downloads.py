@@ -10,7 +10,7 @@ import os
 import urllib.request
 from datetime import datetime, timezone
 
-REPO = "Ahmouuuy/kingoftechnology"
+REPO = "Ahmed1anoo/kingoftechnology"
 
 # (المفتاح في downloads.json, بادئة الوسم)
 APPS = [
