@@ -1,9 +1,9 @@
 {
  "app": "baseera",
- "versionCode": 116,
- "versionName": "1.0.5",
- "apk": "https://ahmouuuy.github.io/kingoftechnology/baseera/Baseera-1.0.5.apk",
+ "versionCode": 117,
+ "versionName": "1.0.6",
+ "apk": "https://ahmouuuy.github.io/kingoftechnology/baseera/Baseera-1.0.6.apk",
  "size": 26176298,
- "sha256": "6f3841217349c9483e2a6048f35a1f70a2853c27e02b29f51462b1c529d4d760",
- "notes": "جديد: «اقرا العنصر بكل سطوره» — الرسالة في الواتس والتطبيقات بتتقرا كلها، العنوان والوقت والتفاصيل"
+ "sha256": "954fefc2a3313b67d44c2ee83aaae8137d768200d9759e7689f259198a183968",
+ "notes": "القراءة المستمرة بقت تكمّل لوحدها لما الشاشة تخلص، وجديد «كمّل القراءة» من مكان ما وقفت"
 }
