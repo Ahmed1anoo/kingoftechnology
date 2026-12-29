@@ -1,10 +1,10 @@
 {
   "app": "nexusagent",
-  "versionCode": 74,
-  "versionName": "3.0",
-  "apkUrl": "https://github.com/Ahmed1anoo/kingoftechnology/releases/download/nexusagent-3.0/AnooSmartChat-3.0.apk",
-  "size": 8815559,
-  "sha256": "b41df0b2b52ec4085565c8efa119c7fb44d30be61e34f8cfd75dd515ab6baa03",
+  "versionCode": 75,
+  "versionName": "3.1",
+  "apkUrl": "https://ahmed1anoo.github.io/kingoftechnology/nexusagent/AnooSmartChat-3.1.apk",
+  "size": 8870202,
+  "sha256": "a4902cd99d3667eace6d4f35e57e0e5ad79db8f1df3d5aa73867517b878df022",
   "beta": true,
-  "notes": "دي نسخة بيتا بنجرّبها، والنسخة الرسمية لسه ما نزلتش. التطبيق بقى بيكلم بوابة أنو على السيرفر: مفيش أي مفتاح على التليفون، والمكالمة المباشرة بقت على موديل أسرع من غير سقف يومي. لو حد الاستخدام اليومي خلص، السبب بيظهر بالعربي. واسم المساعد «أنو» وبس."
+  "notes": "التطبيق بقى بيسأل عن التحديث من العنوان الجديد بعد تغيير اسم حساب جيت هاب. التوقيع اتغير، فالنسخة دي بتتثبت بعد ما تمسح القديمة."
 }
