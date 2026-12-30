@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-29T07:22:53Z",
+  "updated": "2026-12-30T06:48:24Z",
   "note": "عدد مرات تحميل الـAPK من صفحات الـreleases على جيتهاب. مش عدد أشخاص، ومش بيشمل لينكات درايف.",
   "source": "https://github.com/Ahmed1anoo/kingoftechnology/releases",
   "apps": {
     "nexusagent": {
-      "total": 80,
+      "total": 88,
       "versions": [
         {
           "tag": "nexusagent-3.0",
-          "downloads": 3
+          "downloads": 9
         },
         {
           "tag": "nexusagent-2.9",
@@ -124,7 +124,7 @@
         },
         {
           "tag": "nexusagent-1.0",
-          "downloads": 5
+          "downloads": 7
         },
         {
           "tag": "nexusagent-0.18.1",
@@ -141,20 +141,20 @@
       ]
     },
     "noor-quran": {
-      "total": 4,
+      "total": 8,
       "versions": [
         {
           "tag": "noor-quran-2.0.1",
-          "downloads": 4
+          "downloads": 8
         }
       ]
     },
     "share-flash": {
-      "total": 3,
+      "total": 8,
       "versions": [
         {
           "tag": "share-flash-1.1",
-          "downloads": 3
+          "downloads": 8
         }
       ]
     },
