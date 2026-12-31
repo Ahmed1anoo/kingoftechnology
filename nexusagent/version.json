@@ -1,10 +1,10 @@
 {
   "app": "nexusagent",
-  "versionCode": 76,
-  "versionName": "3.1",
-  "apkUrl": "https://ahmed1anoo.github.io/kingoftechnology/nexusagent/AnooSmartChat-3.1.apk",
-  "size": 8857914,
-  "sha256": "94cbd0dc3e81d9b5d4dc05c1727e7a9241b8da20b228284b82903ee2fed94911",
+  "versionCode": 77,
+  "versionName": "3.2",
+  "apkUrl": "https://ahmed1anoo.github.io/kingoftechnology/nexusagent/AnooSmartChat-3.2.apk",
+  "size": 8831943,
+  "sha256": "d7d92ff4f2ee05d450c7483ff9374394edb56cde09276f0473204c330f994026",
   "beta": true,
-  "notes": "نسخة 3.1 المصححة (76). النسخة اللي كانت على الموقع كانت بتقفل على طول لأن ملف الكود (DEX) كان تالف. دي نفس نسخة 3.0 الشغالة، بنفس التوقيع الجديد، فبتتثبت فوق القديمة من غير ما تمسح حاجة."
+  "notes": "دي نسخة بيتا بنجرّبها. الجديد في 3.2: المحرك — تختار المزوّد (جيميناي، OpenAI، DeepSeek، Claude، OpenRouter) وموديلك الرسمي «أنو» أو «أنو برو» بدل خط البيتا، والبحث بقى جوه التطبيق، وشاشة السنة الجديدة. النسخة دي بتفتح على حساب صاحب التطبيق بس لحد ما تتوسّع."
 }
