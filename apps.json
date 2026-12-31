@@ -3,22 +3,15 @@
   "apps": [
     {
       "name": "أنو سمارت شات",
-      "version": "3.1 · بيتا",
-      "download": "https://ahmed1anoo.github.io/kingoftechnology/nexusagent/AnooSmartChat-3.1.apk"
-    },
-    {
-      "name": "بصيرة",
-      "version": "1.0.7",
-      "download": "https://ahmed1anoo.github.io/kingoftechnology/baseera/Baseera-1.0.7.apk"
+      "download": "https://ahmed1anoo.github.io/kingoftechnology/nexusagent/AnooSmartChat-3.2.apk",
+      "version": "3.2 · بيتا"
     },
     {
       "name": "المكتبة الإسلامية نور القرآن",
-      "version": "2.0.1",
       "download": "https://github.com/Ahmed1anoo/kingoftechnology/releases/download/noor-quran-2.0.1/noor-quran.apk"
     },
     {
       "name": "شير فلاش",
-      "version": "1.1",
       "download": "https://github.com/Ahmed1anoo/kingoftechnology/releases/download/share-flash-1.1/share-flash.apk"
     }
   ]
