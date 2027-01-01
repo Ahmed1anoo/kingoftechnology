@@ -1,9 +1,9 @@
 {
  "app": "baseera",
- "versionCode": 120,
- "versionName": "1.0.9",
- "apk": "https://ahmed1anoo.github.io/kingoftechnology/baseera/Baseera-1.0.9.apk",
+ "versionCode": 121,
+ "versionName": "1.0.10",
+ "apk": "https://ahmed1anoo.github.io/kingoftechnology/baseera/Baseera-1.0.10.apk",
  "size": 26176298,
- "sha256": "4e3684189daab144853e361200f4153f23725d54321f1dc4cce8f0b778fb0a47",
- "notes": "جديد: «الصق في خانة الكتابة» و«فين المؤشر» — تعديل النص بقى أسهل"
+ "sha256": "cadde826029f3d6854bcfb05bf606fb7a12f289c92c02a607e499dc534455879",
+ "notes": "جديد: «اقرا اللي في الحافظة» وزرار يقفل اسم التطبيق عند الفتح"
 }
