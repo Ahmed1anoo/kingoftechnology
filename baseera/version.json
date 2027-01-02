@@ -1,9 +1,9 @@
 {
  "app": "baseera",
- "versionCode": 121,
- "versionName": "1.0.10",
- "apk": "https://ahmed1anoo.github.io/kingoftechnology/baseera/Baseera-1.0.10.apk",
+ "versionCode": 122,
+ "versionName": "1.0.11",
+ "apk": "https://ahmed1anoo.github.io/kingoftechnology/baseera/Baseera-1.0.11.apk",
  "size": 26176298,
- "sha256": "cadde826029f3d6854bcfb05bf606fb7a12f289c92c02a607e499dc534455879",
- "notes": "جديد: «اقرا اللي في الحافظة» وزرار يقفل اسم التطبيق عند الفتح"
+ "sha256": "002a6ca6a7ea34931da88ab9d79d068337ac86d435c79b42978985f79051f338",
+ "notes": "جديد: «اقرا آخر إشعار» و«اتهّج العنصر حرف حرف» للأكواد والكلمات الإنجليزي"
 }
